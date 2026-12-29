@@ -25,6 +25,10 @@ For any collaboration or inquiry, feel free to reach out to me at gao_yong@foxma
 
 I co-developed a balloon tag device to measure the survival rate of carps when they travel through hydropower turbines. It's one of the many innovative tools I've helped create to advance ichthyology and ecology.
 
+### 🛠️ Open Source: 河图 · 科研工作台 Hetu Research Workbench
+
+I build [**Hetu Research Workbench（河图 · 科研工作台）**](https://github.com/ethology-github/hetuworkbench) — a local-first literature radar for researchers: top-journal tracking (Nature, Science, PNAS and 28 more, no keyword filtering), a personal literature wiki with knowledge graphs, weekly animated briefings, and NSFC grant intelligence (projects → outputs traced via OpenAlex). Pure Python + SQLite. Everything runs on your own machine — your keys, your library and your data never leave your laptop. MIT licensed, free to use.
+
 ### Professional Experience
 
 - **Chief Scientist**: Leading basin-wide hydroecological investigations in Salween River, Wu River, and Jinsha River.
